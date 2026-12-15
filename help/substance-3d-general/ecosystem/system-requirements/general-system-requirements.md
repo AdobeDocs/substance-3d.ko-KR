@@ -1,5 +1,5 @@
 ---
-helpx_url: 'https://helpx.adobe.com/kr/substance-3d-general/ecosystem/general-system-requirements.html'
+helpx_url: 'https://helpx.adobe.com/substance-3d-general/ecosystem/general-system-requirements.html'
 breadcrumb-title: ''
 description: Substance 3D 애플리케이션의 시스템 요구 사항을 확인하여 하드웨어가 최소, 권장 또는 최적의 사양을 충족하는지 확인하십시오.
 helpx_creative_field: ''
@@ -10,9 +10,9 @@ helpx_tags: ''
 title: 일반 시스템 요구 사항
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: eef3d78f33034f2c24f4c4471d9ccac805184525
+source-git-commit: 68553c827f1a1186ef0dd9343a754405892ece22
 workflow-type: tm+mt
-source-wordcount: '625'
+source-wordcount: '590'
 ht-degree: 2%
 ---
 
@@ -26,7 +26,7 @@ ht-degree: 2%
 | --- | --- | --- | --- |
 | **OS** | Windows 11 64비트 버전 23H2 | Windows 11 64비트 버전 24H1 | Windows 11 64비트 버전 24H2 |
 | **CPU** | Intel Core i5 AMD Ryzen 5 | Intel Core i7 AMD Ryzen 7 | Intel Core i9 AMD Ryzen 9 |
-| **GPU** | NVIDIA GeForce RTX 2060 Super NVIDIA Quadro RTX 4000 AMD Radeon RX 5700 XT AMD Radeon Pro W5700 | NVIDIA GeForce RTX 3080 NVIDIA Quadro RTX A4000 AMD Radeon RX 6800 XT AMD Radeon Pro W7700 | NVIDIA GeForce RTX 4090 NVIDIA Quadro RTX 5000 Ada Generation AMD Radeon RX 7900 XTX AMD Radeon Pro W7800 |
+| **GPU** | NVIDIA GeForce RTX 2060 Super<br>NVIDIA Quadro RTX 4000<br>AMD Radeon RX 5700 XT<br>AMD Radeon Pro W5700 | NVIDIA GeForce RTX 3080<br>NVIDIA Quadro RTX A4000<br>AMD Radeon RX 6800 XT<br>AMD Radeon Pro W7700 | NVIDIA GeForce RTX 4090<br>NVIDIA Quadro RTX 5000 Ada Generation<br>AMD Radeon RX 7900 XTX<br>AMD Radeon Pro W7800 |
 | **VRAM** | 8GB | 16GB | 24GB |
 | **RAM** | 16GB | 32GB | 64GB |
 | **저장소** | 30GB의 사용 가능한 공간이 있는 SSD | 50GB의 사용 가능한 공간이 있는 SSD | 70GB의 사용 가능한 공간이 있는 SSD |
@@ -53,7 +53,7 @@ ht-degree: 2%
 
 |  | 최소 | 권장 | 최적 |
 | --- | --- | --- | --- |
-| **OS** | **기업 ETLA** RHEL 8.6 이상 또는 RHEL 9.2 이상 **Steam** Ubuntu 22.04.1 LTS | **기업 ETLA** RHEL 8.6 이상 또는 RHEL 9.4 이상 **Steam** Ubuntu 22.04.1 LTS 이상 | **기업 ETLA** RHEL 8.6 이상 또는 RHEL 9.4 이상 **Steam** Ubuntu 22.04.1 LTS 이상 |
+| **OS** | **기업 ETLA**<br> RHEL 8.6 이상<br>RHEL 9.2 이상&#x200B;<br><br>**Steam**<br> Ubuntu 22.04.1 LTS | **기업 ETLA**<br> RHEL 8.6 이상<br>RHEL 9.4 이상&#x200B;<br><br>**Steam**<br> Ubuntu 22.04.1 LTS 이상 | **기업 ETLA**<br> RHEL 8.6 이상<br>RHEL 9.4 이상&#x200B;<br><br>**Steam**<br> Ubuntu 22.04.1 LTS 이상 |
 
 **RHEL(Red Hat Enterprise Linux) 9.x**: 애플리케이션에 필요한 xcb-util-cursor 패키지가 2024년 5월 10일에 EPEL 9 저장소에서 제거되었습니다. 이 날짜부터 패키지는 RHEL 9.4 릴리스와 함께 기본 RHEL 9 저장소에서 지원됩니다. 9.4 이전 버전의 RHEL을 사용하는 고객은 2024년 5월 10일 이후에는 더 이상 EPEL 9 저장소에서 xcb-util-cursor 패키지를 소싱할 수 없습니다.
 
@@ -73,18 +73,13 @@ ht-degree: 2%
 
 자세한 내용은 각 애플리케이션의 요구 사항을 살펴보십시오.
 
-<table>
+<table style="table-layout: fixed">
   <tr style="border: 0;">
-    <td style="border: 0;" valign="top"><img src="../../assets/sa-appicon-noshadow-256.png" alt="Substance 3D Sampler 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/ko/docs/substance-3d-sampler/using/getting-started/system-requirements">Substance 3D Sampler</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/ds-appicon-noshadow-256.png" alt="Substance 3D Designer 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/ko/docs/substance-3d-designer/using/getting-started/system-requirements">Substance 3D</a> <a href="https://experienceleague.adobe.com/ko/docs/substance-3d-designer/using/getting-started/system-requirements">Designer</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/pt-appicon-noshadow-256.png" alt="Substance 3D Painter 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/ko/docs/substance-3d-painter/using/getting-started/system-requirements">Substance 3D Painter</a></td>
-  </tr>
-</table>
-
-<table>
-  <tr style="border: 0;">
-    <td style="border: 0;" valign="top"><img src="../../assets/md-appicon-noshadow-256.png" alt="Substance 3D Modeler 아이콘" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-modeler/getting-started/system-requirements.html">Substance 3D Modeler</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/sg-appicon-noshadow-256.png" alt="Substance 3D Stager 아이콘" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-stager/getting-started/system-requirements.html">Substance 3D Stager</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/sa_appicon_256.svg" alt="Substance 3D Sampler 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/getting-started/system-requirements">Substance 3D Sampler</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/ds_appicon_256.svg" alt="Substance 3D Designer 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/before-you-start/system-requirements">Substance 3D Designer</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/pt_appicon_256.svg" alt="Substance 3D Painter 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/getting-started/system-requirements">Substance 3D Painter</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/md_appicon_256.svg" alt="Substance 3D Modeler 아이콘" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-modeler/getting-started/system-requirements.html">Substance 3D Modeler</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/sg_appicon_256.svg" alt="Substance 3D Stager 아이콘" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-stager/getting-started/system-requirements.html">Substance 3D Stager</a></td>
     <td style="border: 0;" valign="top"></td>
   </tr>
 </table>
