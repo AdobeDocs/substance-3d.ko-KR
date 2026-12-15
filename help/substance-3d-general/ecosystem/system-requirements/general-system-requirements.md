@@ -1,5 +1,5 @@
 ---
-helpx_url: 'https://helpx.adobe.com/substance-3d-general/ecosystem/general-system-requirements.html'
+helpx_url: 'https://helpx.adobe.com/kr/substance-3d-general/ecosystem/general-system-requirements.html'
 breadcrumb-title: ''
 description: Substance 3D 애플리케이션의 시스템 요구 사항을 확인하여 하드웨어가 최소, 권장 또는 최적의 사양을 충족하는지 확인하십시오.
 helpx_creative_field: ''
@@ -75,9 +75,9 @@ ht-degree: 2%
 
 <table style="table-layout: fixed">
   <tr style="border: 0;">
-    <td style="border: 0;" valign="top"><img src="../../assets/appicons/sa_appicon_256.svg" alt="Substance 3D Sampler 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/getting-started/system-requirements">Substance 3D Sampler</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/appicons/ds_appicon_256.svg" alt="Substance 3D Designer 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/before-you-start/system-requirements">Substance 3D Designer</a></td>
-    <td style="border: 0;" valign="top"><img src="../../assets/appicons/pt_appicon_256.svg" alt="Substance 3D Painter 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/getting-started/system-requirements">Substance 3D Painter</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/sa_appicon_256.svg" alt="Substance 3D Sampler 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/ko/docs/substance-3d-sampler/using/getting-started/system-requirements">Substance 3D Sampler</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/ds_appicon_256.svg" alt="Substance 3D Designer 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/ko/docs/substance-3d-designer/using/before-you-start/system-requirements">Substance 3D Designer</a></td>
+    <td style="border: 0;" valign="top"><img src="../../assets/appicons/pt_appicon_256.svg" alt="Substance 3D Painter 아이콘" width="64px"/><br><a href="https://experienceleague.adobe.com/ko/docs/substance-3d-painter/using/getting-started/system-requirements">Substance 3D Painter</a></td>
     <td style="border: 0;" valign="top"><img src="../../assets/appicons/md_appicon_256.svg" alt="Substance 3D Modeler 아이콘" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-modeler/getting-started/system-requirements.html">Substance 3D Modeler</a></td>
     <td style="border: 0;" valign="top"><img src="../../assets/appicons/sg_appicon_256.svg" alt="Substance 3D Stager 아이콘" width="64px"/><br><a href="https://helpx.adobe.com/substance-3d-stager/getting-started/system-requirements.html">Substance 3D Stager</a></td>
     <td style="border: 0;" valign="top"></td>
